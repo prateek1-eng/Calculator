@@ -25,8 +25,8 @@ Open your browser and go to:
 http://127.0.0.1:8000/
 
 Requirements
-Python 3.x
-Django
-A web browser
+  Python 3.x
+  Django
+  A web browser
 
 Note: This project was developed without a Python virtual environment. For larger or production projects, using a virtual environment is recommended to keep project dependencies isolated.
